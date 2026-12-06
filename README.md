@@ -11,8 +11,7 @@ I’m a data analyst based in Germany. I started in international relations, mov
 ### Right now
 
 - Learning German intensively (A2 → B1)
-- Building towards analytics engineering: [Data analytics engineer roadmap](https://github.com/AnnieQurat/Data-analytics-engineer-roadmap) (SQL, data modelling, Snowflake, dbt, CI/CD)
-- Building portfolio projects on public datasets
+- Building portfolio projects on public datasets, especially displaying my SQL skills and focusing on retail or supply chain datasets. 
 
 ### Looking for
 
