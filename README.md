@@ -1,4 +1,4 @@
-# Hi, I'm Annie Qurat 👋
+# Hi I'm Annie Qurat! 
 
 I’m a data analyst based in Germany. I started in international relations, moved into data engineering, and then studied development economics. That mix is what I bring: I can work with the numbers, and I care about what they mean for people.
 
